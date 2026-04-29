@@ -1,0 +1,33 @@
+# ==========================
+# 智控天眼（可完整运行：训练 + 生成Demo + 跑报告 + 前端展示）
+# 建议 Python 3.10+
+#
+# ==========================
+
+# ---- Core data stack ----
+numpy>=1.23
+pandas>=1.5
+scikit-learn>=1.2
+
+# ---- NLP / Models ----
+jieba>=0.42.1
+transformers>=4.35
+sentencepiece>=0.1.99
+
+torch>=2.0
+
+# ---- Web UI / Visualization ----
+streamlit>=1.33
+plotly>=5.18
+fastapi>=0.115
+uvicorn>=0.34
+openai>=1.66
+
+# ---- File IO ----
+openpyxl>=3.1
+
+# ---- Stability / Compatibility ----
+# jieba 依赖 pkg_resources，近期 setuptools 会提示弃用；固定到 <81 可减少告警并避免未来移除导致的潜在报错
+setuptools<81
+pytest>=8.3
+httpx>=0.28

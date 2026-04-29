@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.venv/
+.env
+.env.*
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+*.log
+
+# Generated artifacts and bulky local deliverables.
+*.zip
+*.pdf
+run_result.json
+models/
+
+# Old extracted project snapshot; the root project is the current version.
+zhifuture/
